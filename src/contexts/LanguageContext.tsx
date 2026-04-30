@@ -17,7 +17,7 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<Language>("ur"); // Default to Urdu
+  const [language, setLanguageState] = useState<Language>("en"); // Default to Urdu
 
   useEffect(() => {
     // Check local storage for saved language

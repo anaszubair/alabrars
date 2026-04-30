@@ -22,6 +22,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-inter);
   --font-serif: var(--font-amiri);
+  --font-urdu: var(--font-urdu);
 }
 
 :root {
@@ -40,4 +41,14 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), sans-serif;
+}
+
+[dir="rtl"] {
+  --font-sans: var(--font-urdu);
+  font-family: var(--font-urdu), sans-serif;
+}
+
+[dir="rtl"] p {
+  line-height: 2;
+  font-size: 1.125rem;
 }
